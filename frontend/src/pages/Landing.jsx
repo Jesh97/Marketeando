@@ -725,8 +725,8 @@ function Pricing() {
                   {[
                     'Múltiples locales y sedes',
                     'Platos ilimitados',
-                    'Soporte prioritario 24/7',
-                    'Analíticas avanzadas y rotación',
+                    'Soporte prioritario por WhatsApp',
+                    'Estadísticas de visitas a tu carta',
                   ].map((item) => (
                     <li key={item} className="flex items-center gap-2.5">
                       <span className="material-symbols-outlined text-orange-action text-[18px]">check</span>

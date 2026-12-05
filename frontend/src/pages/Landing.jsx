@@ -727,7 +727,6 @@ function Pricing() {
                     'Platos ilimitados',
                     'Soporte prioritario 24/7',
                     'Analíticas avanzadas y rotación',
-                    'Integración con punto de venta (POS)',
                   ].map((item) => (
                     <li key={item} className="flex items-center gap-2.5">
                       <span className="material-symbols-outlined text-orange-action text-[18px]">check</span>
